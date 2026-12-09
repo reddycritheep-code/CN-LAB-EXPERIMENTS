@@ -34,3 +34,4 @@ except OSError as error:
 finally:
     # Close connection
     client_socket.close()
+    
